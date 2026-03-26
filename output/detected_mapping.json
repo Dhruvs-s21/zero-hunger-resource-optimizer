@@ -1,0 +1,9 @@
+{
+  "product_name": "description",
+  "protein_g": null,
+  "calories": null,
+  "total_weight_g": null,
+  "hours_to_expiry": null,
+  "category_id": "food_category_id",
+  "publication_date": "publication_date"
+}
